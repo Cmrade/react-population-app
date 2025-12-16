@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "homepage": "https://Cmrade.github.io/RIP_Zemtsov_IU5-54B_Density_population_FRONT",
+  "homepage": "https://Cmrade.github.io/react-population-app",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
