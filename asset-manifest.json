@@ -1,0 +1,11 @@
+{
+  "files": {
+    "main.css": "/react-population-app/static/css/main.c8bd34b2.css",
+    "main.js": "/react-population-app/static/js/main.6109a0e8.js",
+    "index.html": "/react-population-app/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.c8bd34b2.css",
+    "static/js/main.6109a0e8.js"
+  ]
+}

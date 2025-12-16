@@ -1,0 +1,21 @@
+{
+  "short_name": "ЧИСЛЕННОСТЬ",
+  "name": "ЧИСЛЕННОСТЬ.РФ",
+  "description": "Портал расчета численности населения",
+  "icons": [
+    {
+      "src": "/react-population-app/logo192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/react-population-app/logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/react-population-app/",
+  "display": "standalone",
+  "theme_color": "#bb410f",
+  "background_color": "#ffffff"
+}

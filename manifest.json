@@ -1,0 +1,25 @@
+{
+  "name": "ЧИСЛЕННОСТЬ.РФ",
+  "short_name": "ЧИСЛЕННОСТЬ",
+  "description": "Главный вычислительный портал страны",
+  "start_url": ".",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#1f1f1f",
+  "theme_color": "#bb410f",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "logo192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "logo512.png", 
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "categories": ["education", "productivity"],
+  "screenshots": []
+}
